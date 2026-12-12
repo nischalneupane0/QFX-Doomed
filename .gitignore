@@ -1,0 +1,16 @@
+*.p12
+*.apk
+sample.html
+
+/*.png
+/QFX-integration-request.txt
+*.keystore
+*.jks
+*.pem
+*.key
+.env*
+local.properties
+.idea/
+.vscode/
+__pycache__/
+*.log

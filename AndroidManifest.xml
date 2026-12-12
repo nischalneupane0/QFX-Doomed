@@ -1,0 +1,17 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="local.cinema.lite" android:versionCode="16" android:versionName="3.12">
+    <uses-sdk android:minSdkVersion="24" android:targetSdkVersion="36"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <application android:label="QFX Doomed" android:icon="@mipmap/qfx_launcher"
+        android:roundIcon="@mipmap/qfx_launcher"
+        android:usesCleartextTraffic="false" android:allowBackup="false" android:theme="@android:style/Theme.Material.NoActionBar">
+        <activity android:name=".Booking" android:exported="false" android:process=":listings" />
+        <activity android:name=".Launcher" android:exported="true"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

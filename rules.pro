@@ -1,0 +1,4 @@
+-keep class local.cinema.lite.Launcher { public <init>(); }
+-dontwarn org.jetbrains.annotations.**
+-dontwarn java.lang.ClassValue
+-keep class local.cinema.lite.Booking { public <init>(); }
