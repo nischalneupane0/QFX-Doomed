@@ -1,37 +1,22 @@
-# QFX Doomed
+# QFX Doomed 4.10
 
-A local, unofficial Kotlin app for browsing QFX films and cinema schedules. The Android package is `local.cinema.lite`. It requests Internet access only.
+An unofficial, themed Android window for the QFX Cinemas website. Requires Android 9 or newer and an updated Android System WebView. The package is local.cinema.lite.
 
-Search the Showing, Coming soon and Saved tabs by title, language, genre or cast. Tap a current film to choose a screening. Open **About this movie** for the plot, credits and trailer. Upcoming films show their release information. Your watchlist is stored locally.
+## Using the app
 
-The app uses the public catalog, cinema directory and weekly schedule from [QFX Cinemas](https://www.qfxcinemas.com/). Posters load from QFX image hosts. The optional trailer button opens the YouTube Android app. Schedules are cached in memory for two minutes. Refresh reloads the catalog and clears the schedule cache. Changes to QFX's public data format can affect this app.
+Open a numbered account to go directly to the official QFX homepage in that session. Posters, movie pages, showtimes and account details are served by QFX. Tap the site’s profile icon to access your account. The QFX Doomed logo returns to the homepage, Reload refreshes the current page, and Switch returns to the account chooser.
 
-## Showtimes and seats
+Sign in and Add another account open separate website sessions. Choose a city if QFX asks. If the session expires, use the website’s sign-in option. Up to three sessions use separate Android WebView storage directories. Numbers refer to sessions and do not guarantee an active login. Anyone with access to the unlocked app can open these sessions. Sign out through the QFX menu before reusing a slot for someone else.
 
-The map measures the displayed seat centers, row labels and price sections from QFX in one coordinate system. Fit and zoom scale the entire plan uniformly, preserving aisle widths and the alignment of partial rows. The app keeps its native colors and selection controls.
+The cinema, date, language and time controls use the Doomed theme. The seat map opens fitted to the screen. Pinch with two fingers or tap + or − to zoom up to 4×. Drag with one finger to pan and tap Fit to see the full layout again. The QFX page controls seat selection, pricing and availability.
 
-Open a current movie. Choose a city, date, cinema, language and time. The whole seat map fits on screen initially. Pinch or use **+** and **−** to zoom up to 4×. Drag to move around the map and tap **Fit** to see all rows again. Tap a teal chair to preview a selection in amber. Zooming keeps your selections. Changing screenings clears them. The displayed price and seat status reflect the public page when it loaded. Availability can change.
+The app hides the rotating homepage banner and stops its autoplay. It applies a local dark and amber stylesheet to the official website. Website changes can affect the appearance. Top-level navigation is restricted to HTTPS on www.qfxcinemas.com. External providers and payment redirects may be unavailable. The app does not copy account credentials or run a separate movie catalog.
 
-The booking controls and chair grid are native Kotlin views. A separate Android process uses the system WebView to render the public QFX booking page behind the native interface. It reads the visible filters, showtime labels, price bands, row cells and color legend. No seats are clicked on the QFX site. Unsupported icons are treated as unknown. The page structure may change, and some venues or screenings may have no chart available. If loading fails, try **Weekly schedule**.
+## Building
 
-The booking reader remembers the last confirmed city. A movie's initial showtimes can appear from a two-minute local cache while QFX confirms the date, cinema, language and time. A selection made during this check is applied only if the options still match. Returning from a screening can redisplay showtimes for 90 seconds while the reader rechecks them. Reopening the same screening can show a gray, nonselectable layout for up to 90 seconds from the previous check. The app requests fresh availability before enabling seat selection. The weekly schedule uses a separate cache.
+Run python build.py with Android Studio's bundled JDK and Kotlin compiler, Android SDK platform 36 and build tools 36.0.0. The active sources are AccountLauncher.kt and Account.kt. Older native listing and booking sources remain outside the build. Keep local-test.p12 private and reuse it for updates. Install with adb install -r QFXDoomed.apk.
 
-## QFX accounts
+## Background
 
-The native Account panel shows sign-in status and opens locally saved films. This version has no QFX sign-in integration. It cannot read the official app’s account, use a previous website session, reserve seats, process payments or issue tickets. The public booking reader is separate from Account.
-
-## Build
-
-The original logo is in `branding/QFX_Doomed_Refined_Dark.svg`. The generated Android vectors are included in `res`. Run `node branding/convert.mjs` from the repository root to regenerate them from this SVG.
-
-Run `python build.py` from the repository root on Windows. The build script uses Android SDK platform 36, Build Tools 36.0.0 and the JDK and Kotlin compiler bundled with Android Studio. Keep the local test signing file private and retain it for updates. Use `adb install -r QFXDoomed.apk` to update the separate app.
-
-## Downloads and documentation
-
-[Download the Android build](https://github.com/nischalneupane0/QFX-Doomed/releases/latest) from the private releases page. Check the SHA-256 digest before installing. This is a locally signed, unofficial build.
-
-- [Android package analysis and inventory](docs/review/README.md)
-- [Offline inventory script](docs/review/inspect_qfx.py)
-- [Draft request for QFX account integration](docs/QFX-integration-request.txt)
-
-The reference APKs, signing key, temporary test builds and private device captures are excluded.
+- [Sign-in research](docs/QFX-sign-in.md)
+- [Original Android package review](docs/review/README.md)

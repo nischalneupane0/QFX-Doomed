@@ -75,7 +75,8 @@ internal fun Activity.qfxLogo(center:Boolean)=ImageView(this).apply {
     setImageResource(resources.getIdentifier("qfx_wordmark","drawable",packageName))
 }
 
-class Launcher:Activity() {
+class Movies:Activity() {
+    private val slot by lazy { intent.getIntExtra("slot",1).coerceIn(1,3) }
     private val network=Executors.newFixedThreadPool(3)
     private val images=Executors.newFixedThreadPool(3)
     private val cache=object:LruCache<String,Bitmap>(20*1024*1024) {
@@ -177,13 +178,15 @@ class Launcher:Activity() {
             }
         }
         setContentView(root)
-        loadPreferences("")
+        loadPreferences(if(slot==1) "" else slot.toString())
         tab=state?.getInt("tab") ?: 0
         home=box()
         root.put(home,weight=1f,height=0)
         val head=box(true).apply { gravity=Gravity.CENTER_VERTICAL }
         head.put(qfxLogo(false).apply { setPadding(0,0,dp(12),0) },weight=1f,height=dp(52))
-        head.put(chip("Account") { accounts() })
+        head.put(chip("My Account") {
+            startActivity(accountIntent(slot))
+        }.apply { contentDescription="My Account $slot" })
         head.put(chip("↻") { refresh() }.apply { textSize=23f;minWidth=dp(46);contentDescription="Refresh movies" },6)
         home.put(head)
         search=EditText(this).apply {
@@ -212,26 +215,6 @@ class Launcher:Activity() {
         if(Build.VERSION.SDK_INT>=33) onBackInvokedDispatcher.registerOnBackInvokedCallback(
             OnBackInvokedDispatcher.PRIORITY_DEFAULT) { back() }
         refresh(state?.getString("film") ?: intent.getStringExtra("movie_id").orEmpty())
-    }
-    private fun accounts() {
-        val options=box().apply {
-            setPadding(dp(20),dp(20),dp(20),dp(14))
-            background=bg(TILE)
-        }
-        val dialog=AlertDialog.Builder(this).setView(ScrollView(this).apply { addView(options) }).create()
-        options.put(text("QFX account",22,WHITE,true))
-        options.put(text("Not signed in",16,ORANGE,true),12)
-        options.put(text("QFX sign-in is unavailable in this app. You can still browse shows and preview seats.",15,GRAY),8)
-        options.put(text("Saved on this phone",14,WHITE,true),20)
-        options.put(chip("View saved films",true) {
-            dialog.dismiss()
-            tab=2
-            search.text.clear()
-            render()
-        },8)
-        options.put(chip("Close") { dialog.dismiss() },8)
-        dialog.show()
-        dialog.window?.setBackgroundDrawable(android.graphics.drawable.ColorDrawable(Color.TRANSPARENT))
     }
     @Deprecated("Platform activity callback")
     override fun onActivityResult(code:Int,result:Int,data:android.content.Intent?) {
@@ -305,7 +288,7 @@ class Launcher:Activity() {
                 val card=box()
                 row.put(card,if(i==0)0 else 12,1f)
                 val movie=group.getOrNull(i) ?: return@repeat
-                val pic=object:FrameLayout(this@Launcher) {
+                val pic=object:FrameLayout(this@Movies) {
                     override fun onMeasure(w:Int,h:Int) {
                         val desired=(MeasureSpec.getSize(w)*1.43f).toInt()
                         super.onMeasure(w,MeasureSpec.makeMeasureSpec(desired,MeasureSpec.EXACTLY))

@@ -5,7 +5,9 @@ Hello QFX team,
 
 Does QFX offer an approved way for an independent Android app to let customers sign in with their existing QFX accounts? I would like each customer to authenticate directly with QFX and be able to switch between multiple accounts on the same phone.
 
-If this is supported, could you share the developer documentation, registration process and any test environment details? I would also appreciate guidance on account switching, session expiry and signing out of a single account.
+Does QFX or Brij provide a partner API or Android SDK for native email/password sign-in and OTP verification without a browser redirect? Can a customer sign in with an OTP alone, and which delivery channels are supported?
+
+If supported, please share the developer documentation, Android app registration requirements and sandbox access process. We would like to display the active customer's profile and support session renewal, adding another account, switching between concurrent sessions and signing out of one account independently.
 
 The Android package is local.cinema.lite. The app is an unofficial personal project.
 

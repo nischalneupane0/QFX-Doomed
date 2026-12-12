@@ -26,9 +26,9 @@ with tempfile.TemporaryDirectory() as temp:
     key = root / 'local-test.p12'
     run(tools / 'aapt.exe', 'package', '-f', '-M', 'AndroidManifest.xml',
         '-S', 'res', '-I', android, '-F', unsigned)
-    run(kotlin / 'bin/kotlinc.bat', '-classpath', android, '-d', work / 'app.jar', 'Launcher.kt', 'Booking.kt', 'SeatZoom.kt')
+    run(kotlin / 'bin/kotlinc.bat', '-classpath', android, '-d', work / 'app.jar', 'AccountLauncher.kt', 'Account.kt')
     run(jdk / 'bin/java.exe', '-cp', tools / 'lib/d8.jar', 'com.android.tools.r8.R8',
-        '--release', '--min-api', '24', '--lib', android, '--pg-conf', 'rules.pro',
+        '--release', '--min-api', '28', '--lib', android, '--pg-conf', 'rules.pro',
         '--output', work, work / 'app.jar', kotlin / 'lib/kotlin-stdlib.jar')
     with zipfile.ZipFile(unsigned, 'a', zipfile.ZIP_DEFLATED) as apk:
         apk.write(work / 'classes.dex', 'classes.dex')

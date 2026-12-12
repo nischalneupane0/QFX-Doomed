@@ -1,11 +1,13 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    package="local.cinema.lite" android:versionCode="16" android:versionName="3.12">
-    <uses-sdk android:minSdkVersion="24" android:targetSdkVersion="36"/>
+    package="local.cinema.lite" android:versionCode="29" android:versionName="4.10">
+    <uses-sdk android:minSdkVersion="28" android:targetSdkVersion="36"/>
     <uses-permission android:name="android.permission.INTERNET"/>
     <application android:label="QFX Doomed" android:icon="@mipmap/qfx_launcher"
         android:roundIcon="@mipmap/qfx_launcher"
         android:usesCleartextTraffic="false" android:allowBackup="false" android:theme="@android:style/Theme.Material.NoActionBar">
-        <activity android:name=".Booking" android:exported="false" android:process=":listings" />
+        <activity android:name=".AccountOne" android:exported="false" android:process=":account1" android:windowSoftInputMode="adjustResize" android:configChanges="orientation|screenSize|keyboardHidden"/>
+        <activity android:name=".AccountTwo" android:exported="false" android:process=":account2" android:windowSoftInputMode="adjustResize" android:configChanges="orientation|screenSize|keyboardHidden"/>
+        <activity android:name=".AccountThree" android:exported="false" android:process=":account3" android:windowSoftInputMode="adjustResize" android:configChanges="orientation|screenSize|keyboardHidden"/>
         <activity android:name=".Launcher" android:exported="true"
             android:windowSoftInputMode="adjustResize">
             <intent-filter>
