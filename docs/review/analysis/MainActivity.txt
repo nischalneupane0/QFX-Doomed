@@ -1,0 +1,163 @@
+  Class descriptor  : 'Lcom/exolutus/qfxcinemas/MainActivity;'
+  Access flags      : 0x0011 (PUBLIC FINAL)
+  Superclass        : 'Lio/flutter/embedding/android/FlutterFragmentActivity;'
+  Interfaces        -
+  Static fields     -
+    #0              : (in Lcom/exolutus/qfxcinemas/MainActivity;)
+      name          : 'CHANNEL'
+      type          : 'Ljava/lang/String;'
+      access        : 0x001a (PRIVATE STATIC FINAL)
+      value         : "method_channel/twa"
+    #1              : (in Lcom/exolutus/qfxcinemas/MainActivity;)
+      name          : 'Companion'
+      type          : 'Lcom/exolutus/qfxcinemas/MainActivity$Companion;'
+      access        : 0x0019 (PUBLIC STATIC FINAL)
+  Instance fields   -
+  Direct methods    -
+    #0              : (in Lcom/exolutus/qfxcinemas/MainActivity;)
+      name          : '$r8$lambda$O0OVZ_D5PakJrC6nZALW0wwcnk8'
+      type          : '(Lcom/exolutus/qfxcinemas/MainActivity;Lio/flutter/plugin/common/MethodCall;Lio/flutter/plugin/common/MethodChannel$Result;)V'
+      access        : 0x1009 (PUBLIC STATIC SYNTHETIC)
+      code          -
+      registers     : 3
+      ins           : 3
+      outs          : 3
+      insns size    : 4 16-bit code units
+25d5c8:                                        |[25d5c8] com.exolutus.qfxcinemas.MainActivity.$r8$lambda$O0OVZ_D5PakJrC6nZALW0wwcnk8:(Lcom/exolutus/qfxcinemas/MainActivity;Lio/flutter/plugin/common/MethodCall;Lio/flutter/plugin/common/MethodChannel$Result;)V
+25d5d8: 7130 133d 1002                         |0000: invoke-static {v0, v1, v2}, Lcom/exolutus/qfxcinemas/MainActivity;.configureFlutterEngine$lambda$0:(Lcom/exolutus/qfxcinemas/MainActivity;Lio/flutter/plugin/common/MethodCall;Lio/flutter/plugin/common/MethodChannel$Result;)V // method@3d13
+25d5de: 0e00                                   |0003: return-void
+      catches       : (none)
+      positions     :
+      locals        :
+
+    #1              : (in Lcom/exolutus/qfxcinemas/MainActivity;)
+      name          : '<clinit>'
+      type          : '()V'
+      access        : 0x10008 (STATIC CONSTRUCTOR)
+      code          -
+      registers     : 2
+      ins           : 0
+      outs          : 2
+      insns size    : 9 16-bit code units
+25d5e0:                                        |[25d5e0] com.exolutus.qfxcinemas.MainActivity.<clinit>:()V
+25d5f0: 2200 ce0a                              |0000: new-instance v0, Lcom/exolutus/qfxcinemas/MainActivity$Companion; // type@0ace
+25d5f4: 1201                                   |0002: const/4 v1, #int 0 // #0
+25d5f6: 7020 0e3d 1000                         |0003: invoke-direct {v0, v1}, Lcom/exolutus/qfxcinemas/MainActivity$Companion;.<init>:(Lkotlin/jvm/internal/DefaultConstructorMarker;)V // method@3d0e
+25d5fc: 6900 6c29                              |0006: sput-object v0, Lcom/exolutus/qfxcinemas/MainActivity;.Companion:Lcom/exolutus/qfxcinemas/MainActivity$Companion; // field@296c
+25d600: 0e00                                   |0008: return-void
+      catches       : (none)
+      positions     :
+      locals        :
+
+    #2              : (in Lcom/exolutus/qfxcinemas/MainActivity;)
+      name          : '<init>'
+      type          : '()V'
+      access        : 0x10001 (PUBLIC CONSTRUCTOR)
+      code          -
+      registers     : 1
+      ins           : 1
+      outs          : 1
+      insns size    : 4 16-bit code units
+25d604:                                        |[25d604] com.exolutus.qfxcinemas.MainActivity.<init>:()V
+25d614: 7010 04f1 0000                         |0000: invoke-direct {v0}, Lio/flutter/embedding/android/FlutterFragmentActivity;.<init>:()V // method@f104
+25d61a: 0e00                                   |0003: return-void
+      catches       : (none)
+      positions     :
+        0x0000 line=16
+      locals        :
+        0x0000 - 0x0004 reg=0 this Lcom/exolutus/qfxcinemas/MainActivity;
+
+    #3              : (in Lcom/exolutus/qfxcinemas/MainActivity;)
+      name          : 'configureFlutterEngine$lambda$0'
+      type          : '(Lcom/exolutus/qfxcinemas/MainActivity;Lio/flutter/plugin/common/MethodCall;Lio/flutter/plugin/common/MethodChannel$Result;)V'
+      access        : 0x001a (PRIVATE STATIC FINAL)
+      code          -
+      registers     : 4
+      ins           : 3
+      outs          : 2
+      insns size    : 24 16-bit code units
+25d61c:                                        |[25d61c] com.exolutus.qfxcinemas.MainActivity.configureFlutterEngine$lambda$0:(Lcom/exolutus/qfxcinemas/MainActivity;Lio/flutter/plugin/common/MethodCall;Lio/flutter/plugin/common/MethodChannel$Result;)V
+25d62c: 1a00 2f8d                              |0000: const-string v0, "call" // string@8d2f
+25d630: 7120 cef9 0200                         |0002: invoke-static {v2, v0}, Lkotlin/jvm/internal/Intrinsics;.checkNotNullParameter:(Ljava/lang/Object;Ljava/lang/String;)V // method@f9ce
+25d636: 1a00 90ca                              |0005: const-string v0, "result" // string@ca90
+25d63a: 7120 cef9 0300                         |0007: invoke-static {v3, v0}, Lkotlin/jvm/internal/Intrinsics;.checkNotNullParameter:(Ljava/lang/Object;Ljava/lang/String;)V // method@f9ce
+25d640: 5422 a46d                              |000a: iget-object v2, v2, Lio/flutter/plugin/common/MethodCall;.method:Ljava/lang/String; // field@6da4
+25d644: 1a03 d9c2                              |000c: const-string v3, "openTWA" // string@c2d9
+25d648: 7120 caf9 3200                         |000e: invoke-static {v2, v3}, Lkotlin/jvm/internal/Intrinsics;.areEqual:(Ljava/lang/Object;Ljava/lang/Object;)Z // method@f9ca
+25d64e: 0a02                                   |0011: move-result v2
+25d650: 3802 0500                              |0012: if-eqz v2, 0017 // +0005
+25d654: 7010 143d 0100                         |0014: invoke-direct {v1}, Lcom/exolutus/qfxcinemas/MainActivity;.launchTWA:()V // method@3d14
+25d65a: 0e00                                   |0017: return-void
+      catches       : (none)
+      positions     :
+        0x000a line=23
+        0x000c line=24
+        0x0014 line=25
+      locals        :
+        0x0000 - 0x0018 reg=1 (null) Lcom/exolutus/qfxcinemas/MainActivity;
+        0x0000 - 0x0018 reg=2 (null) Lio/flutter/plugin/common/MethodCall;
+        0x0000 - 0x0018 reg=3 (null) Lio/flutter/plugin/common/MethodChannel$Result;
+
+    #4              : (in Lcom/exolutus/qfxcinemas/MainActivity;)
+      name          : 'launchTWA'
+      type          : '()V'
+      access        : 0x0012 (PRIVATE FINAL)
+      code          -
+      registers     : 4
+      ins           : 1
+      outs          : 3
+      insns size    : 23 16-bit code units
+25d6ac:                                        |[25d6ac] com.exolutus.qfxcinemas.MainActivity.launchTWA:()V
+25d6bc: 2200 4f00                              |0000: new-instance v0, Landroid/content/Intent; // type@004f
+25d6c0: 0731                                   |0002: move-object v1, v3
+25d6c2: 1f01 4900                              |0003: check-cast v1, Landroid/content/Context; // type@0049
+25d6c6: 1c02 f41a                              |0005: const-class v2, Lcom/google/androidbrowserhelper/trusted/LauncherActivity; // type@1af4
+25d6ca: 7030 7901 1002                         |0007: invoke-direct {v0, v1, v2}, Landroid/content/Intent;.<init>:(Landroid/content/Context;Ljava/lang/Class;)V // method@0179
+25d6d0: 1a01 e6ac                              |000a: const-string v1, "https://skillclash.com" // string@ace6
+25d6d4: 7110 0d04 0100                         |000c: invoke-static {v1}, Landroid/net/Uri;.parse:(Ljava/lang/String;)Landroid/net/Uri; // method@040d
+25d6da: 0c01                                   |000f: move-result-object v1
+25d6dc: 6e20 a801 1000                         |0010: invoke-virtual {v0, v1}, Landroid/content/Intent;.setData:(Landroid/net/Uri;)Landroid/content/Intent; // method@01a8
+25d6e2: 6e20 153d 0300                         |0013: invoke-virtual {v3, v0}, Lcom/exolutus/qfxcinemas/MainActivity;.startActivity:(Landroid/content/Intent;)V // method@3d15
+25d6e8: 0e00                                   |0016: return-void
+      catches       : (none)
+      positions     :
+        0x0000 line=39
+        0x000a line=40
+        0x0013 line=41
+      locals        :
+        0x0000 - 0x0017 reg=3 this Lcom/exolutus/qfxcinemas/MainActivity;
+
+  Virtual methods   -
+    #0              : (in Lcom/exolutus/qfxcinemas/MainActivity;)
+      name          : 'configureFlutterEngine'
+      type          : '(Lio/flutter/embedding/engine/FlutterEngine;)V'
+      access        : 0x0001 (PUBLIC)
+      code          -
+      registers     : 4
+      ins           : 2
+      outs          : 3
+      insns size    : 32 16-bit code units
+25d65c:                                        |[25d65c] com.exolutus.qfxcinemas.MainActivity.configureFlutterEngine:(Lio/flutter/embedding/engine/FlutterEngine;)V
+25d66c: 1a00 249d                              |0000: const-string v0, "flutterEngine" // string@9d24
+25d670: 7120 cef9 0300                         |0002: invoke-static {v3, v0}, Lkotlin/jvm/internal/Intrinsics;.checkNotNullParameter:(Ljava/lang/Object;Ljava/lang/String;)V // method@f9ce
+25d676: 7110 1cf1 0300                         |0005: invoke-static {v3}, Lio/flutter/plugins/GeneratedPluginRegistrant;.registerWith:(Lio/flutter/embedding/engine/FlutterEngine;)V // method@f11c
+25d67c: 2200 4f29                              |0008: new-instance v0, Lio/flutter/plugin/common/MethodChannel; // type@294f
+25d680: 6e10 05f1 0300                         |000a: invoke-virtual {v3}, Lio/flutter/embedding/engine/FlutterEngine;.getDartExecutor:()Lio/flutter/embedding/engine/dart/DartExecutor; // method@f105
+25d686: 0c03                                   |000d: move-result-object v3
+25d688: 6e10 06f1 0300                         |000e: invoke-virtual {v3}, Lio/flutter/embedding/engine/dart/DartExecutor;.getBinaryMessenger:()Lio/flutter/plugin/common/BinaryMessenger; // method@f106
+25d68e: 0c03                                   |0011: move-result-object v3
+25d690: 1a01 22bd                              |0012: const-string v1, "method_channel/twa" // string@bd22
+25d694: 7030 19f1 3001                         |0014: invoke-direct {v0, v3, v1}, Lio/flutter/plugin/common/MethodChannel;.<init>:(Lio/flutter/plugin/common/BinaryMessenger;Ljava/lang/String;)V // method@f119
+25d69a: 2203 cd0a                              |0017: new-instance v3, Lcom/exolutus/qfxcinemas/MainActivity$$ExternalSyntheticLambda0; // type@0acd
+25d69e: 7020 0b3d 2300                         |0019: invoke-direct {v3, v2}, Lcom/exolutus/qfxcinemas/MainActivity$$ExternalSyntheticLambda0;.<init>:(Lcom/exolutus/qfxcinemas/MainActivity;)V // method@3d0b
+25d6a4: 6e20 1bf1 3000                         |001c: invoke-virtual {v0, v3}, Lio/flutter/plugin/common/MethodChannel;.setMethodCallHandler:(Lio/flutter/plugin/common/MethodChannel$MethodCallHandler;)V // method@f11b
+25d6aa: 0e00                                   |001f: return-void
+      catches       : (none)
+      positions     :
+        0x0005 line=19
+        0x0008 line=20
+      locals        :
+        0x0000 - 0x0020 reg=2 this Lcom/exolutus/qfxcinemas/MainActivity;
+        0x0000 - 0x0020 reg=3 (null) Lio/flutter/embedding/engine/FlutterEngine;
+
+  source_file_idx   : 24764 (MainActivity.kt)

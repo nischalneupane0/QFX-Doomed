@@ -1,0 +1,12 @@
+To: support@qfxcinemas.com
+Subject: Android sign-in integration for an independent cinema app
+
+Hello QFX team,
+
+Does QFX offer an approved way for an independent Android app to let customers sign in with their existing QFX accounts? I would like each customer to authenticate directly with QFX and be able to switch between multiple accounts on the same phone.
+
+If this is supported, could you share the developer documentation, registration process and any test environment details? I would also appreciate guidance on account switching, session expiry and signing out of a single account.
+
+The Android package is local.cinema.lite. The app is an unofficial personal project.
+
+Thank you.

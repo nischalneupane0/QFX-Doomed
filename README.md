@@ -25,3 +25,13 @@ The native Account panel shows sign-in status and opens locally saved films. Thi
 The original logo is in `branding/QFX_Doomed_Refined_Dark.svg`. The generated Android vectors are included in `res`. Run `node branding/convert.mjs` from the repository root to regenerate them from this SVG.
 
 Run `python build.py` from the repository root on Windows. The build script uses Android SDK platform 36, Build Tools 36.0.0 and the JDK and Kotlin compiler bundled with Android Studio. Keep the local test signing file private and retain it for updates. Use `adb install -r QFXDoomed.apk` to update the separate app.
+
+## Downloads and documentation
+
+[Download the Android build](https://github.com/nischalneupane0/QFX-Doomed/releases/latest) from the private releases page. Check the SHA-256 digest before installing. This is a locally signed, unofficial build.
+
+- [Android package analysis and inventory](docs/review/README.md)
+- [Offline inventory script](docs/review/inspect_qfx.py)
+- [Draft request for QFX account integration](docs/QFX-integration-request.txt)
+
+The reference APKs, signing key, temporary test builds and private device captures are excluded.

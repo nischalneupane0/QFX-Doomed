@@ -14,3 +14,4 @@ local.properties
 .vscode/
 __pycache__/
 *.log
+/docs/review/apk/
