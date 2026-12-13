@@ -1,5 +1,5 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    package="local.cinema.lite" android:versionCode="29" android:versionName="4.10">
+    package="local.cinema.lite" android:versionCode="44" android:versionName="4.25">
     <uses-sdk android:minSdkVersion="28" android:targetSdkVersion="36"/>
     <uses-permission android:name="android.permission.INTERNET"/>
     <application android:label="QFX Doomed" android:icon="@mipmap/qfx_launcher"
@@ -8,6 +8,13 @@
         <activity android:name=".AccountOne" android:exported="false" android:process=":account1" android:windowSoftInputMode="adjustResize" android:configChanges="orientation|screenSize|keyboardHidden"/>
         <activity android:name=".AccountTwo" android:exported="false" android:process=":account2" android:windowSoftInputMode="adjustResize" android:configChanges="orientation|screenSize|keyboardHidden"/>
         <activity android:name=".AccountThree" android:exported="false" android:process=":account3" android:windowSoftInputMode="adjustResize" android:configChanges="orientation|screenSize|keyboardHidden"/>
+        <activity android:name=".AccountFour" android:exported="false" android:process=":account4" android:windowSoftInputMode="adjustResize" android:configChanges="orientation|screenSize|keyboardHidden"/>
+        <activity android:name=".AccountFive" android:exported="false" android:process=":account5" android:windowSoftInputMode="adjustResize" android:configChanges="orientation|screenSize|keyboardHidden"/>
+        <activity android:name=".AccountSix" android:exported="false" android:process=":account6" android:windowSoftInputMode="adjustResize" android:configChanges="orientation|screenSize|keyboardHidden"/>
+        <activity android:name=".AccountSeven" android:exported="false" android:process=":account7" android:windowSoftInputMode="adjustResize" android:configChanges="orientation|screenSize|keyboardHidden"/>
+        <activity android:name=".AccountEight" android:exported="false" android:process=":account8" android:windowSoftInputMode="adjustResize" android:configChanges="orientation|screenSize|keyboardHidden"/>
+        <activity android:name=".AccountNine" android:exported="false" android:process=":account9" android:windowSoftInputMode="adjustResize" android:configChanges="orientation|screenSize|keyboardHidden"/>
+        <activity android:name=".AccountTen" android:exported="false" android:process=":account10" android:windowSoftInputMode="adjustResize" android:configChanges="orientation|screenSize|keyboardHidden"/>
         <activity android:name=".Launcher" android:exported="true"
             android:windowSoftInputMode="adjustResize">
             <intent-filter>
